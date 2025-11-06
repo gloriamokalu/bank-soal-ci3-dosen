@@ -1,0 +1,10 @@
+{
+    "require": {
+        "phpoffice/phpspreadsheet": "^4.2",
+        "phpoffice/phpexcel": "^1.8"
+    },
+    "config": {
+
+        "platform-check": false
+    }
+}
